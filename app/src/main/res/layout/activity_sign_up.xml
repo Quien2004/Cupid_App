@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/signupIcon"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/cupid" />
+
+
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="12dp"
+            android:layout_below="@+id/signupIcon"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etUserName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User Name"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:inputType="textPersonName"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:layout_below="@+id/etFullName"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:inputType="textEmailAddress"
+            android:layout_below="@id/etUserName"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:padding="12dp"
+            android:inputType="textPassword"
+            android:background="@drawable/rounded_input"
+            android:layout_below="@id/etEmail"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:layout_below="@id/etPassword"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:inputType="phone"
+            android:layout_below="@id/etConfirmPassword"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/etDob"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date of Birth (DD/MM/YYYY)"
+            android:padding="12dp"
+            android:background="@drawable/rounded_input"
+            android:layout_below="@id/etPhone"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:textColorHint="@color/signup_text"
+            android:textColor="@color/black"/>
+
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/etDob"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Male"
+                android:layout_marginEnd="16dp"
+                android:textColor="@color/black"/>
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Female"
+                android:textColor="@color/black"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:backgroundTint="@color/button_color"
+            android:textColor="@android:color/white"
+            android:layout_below="@id/rgGender"
+            android:layout_marginTop="16dp"
+            />
+
+        <TextView
+            android:id="@+id/tvUsernameError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/text_color"
+            android:layout_marginTop="4dp"
+            android:layout_below="@id/btnSignUp"/>
+
+        <TextView
+
+            android:id="@+id/orText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvUsernameError"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="16dp"
+            android:text="OR"
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            />
+
+
+
+
+        <TextView
+            android:id="@+id/alreadyHaveAccount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/orText"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:text="Already have an account? Log in"
+            android:textColor="@color/sign"
+            android:textSize="14sp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </RelativeLayout>
+</ScrollView>

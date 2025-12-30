@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    android:gravity="center"
+    android:id="@+id/search"
+    tools:context=".Views.Homepage.Search.SearchFragment">
+
+    <LinearLayout
+        android:id="@+id/rjc0dai8y2q"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:background="@drawable/gradient_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btn_backSearch"
+            android:layout_width="24dp"
+            android:layout_height="match_parent"
+            android:src="@drawable/back">
+        </ImageView>
+
+        <Spinner
+            android:id="@+id/filterSpinner"
+            android:layout_width="150dp"
+            android:layout_height="38dp"
+            android:textAlignment="center"
+            android:background="@drawable/round"
+            android:layout_marginEnd="8dp" />
+
+        <Spinner
+            android:id="@+id/filterInfo"
+            android:layout_width="150dp"
+            android:layout_height="38dp"
+            android:textAlignment="center"
+            android:background="@drawable/round"
+            android:layout_marginEnd="8dp" />
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/check"
+            android:id="@+id/ok"/>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/resultsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="56dp"
+        android:clipToPadding="false"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rjc0dai8y2q"
+        tools:layout_editor_absoluteX="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
